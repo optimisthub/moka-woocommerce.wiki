@@ -1,3 +1,7 @@
+#### Version 3.0
+- Feature : Subscriptions feature added. 
+
+
 #### Version 2.9.5
 - Issues : Moka api errors on reciept page. 
 
