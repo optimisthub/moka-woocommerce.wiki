@@ -1,1 +1,1 @@
-Abonelik özelliğinin kullanımı : https://github.com/optimisthub/moka-woocommerce/wiki/Moka-Pos-WooCommerce-Eklentisi-Tekrarlayan-%C3%96demeler---Abonelikler-%C3%96zelli%C4%9Fi-Kullan%C4%B1m%C4%B1
+[Abonelik Özelliğinin Aktifleştirilmesi ve Kullanımı](https://github.com/optimisthub/moka-woocommerce/wiki/Moka-Pos-WooCommerce-Eklentisi-Tekrarlayan-%C3%96demeler---Abonelikler-%C3%96zelli%C4%9Fi-Kullan%C4%B1m%C4%B1)
