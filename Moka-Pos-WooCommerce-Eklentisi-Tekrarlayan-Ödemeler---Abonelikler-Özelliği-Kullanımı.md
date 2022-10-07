@@ -39,7 +39,7 @@ Kullanıcınız, satın aldığı abonelikleri Hesabım > Abonelikler menüsünd
 
 ![image](https://user-images.githubusercontent.com/2514952/192625169-903d6b4a-8310-41b6-a455-6e9e78321bc8.png)
 
-## Aboneliklerin Admin Panel'de düzenlenmesi 
+## Aboneliklerin Admin Panel'de düzenlenmesi 
 
 Yöneticiler, kullanıcıların satın aldığı abonelikleri Abonelikler menüsünden düzenleyebilir ve görebilir.
 
