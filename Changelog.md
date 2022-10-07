@@ -1,3 +1,6 @@
+#### Version 3.0.1
+- Feature : Subscriptions class issues. 
+
 #### Version 3.0
 - Feature : Subscriptions feature added. 
 
