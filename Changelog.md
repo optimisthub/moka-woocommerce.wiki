@@ -1,3 +1,49 @@
+#### Version 3.7.3
+- Issue : CSS issues on radio selections checkout page.
+
+#### Version 3.7.2
+- Issue : Change Installment shortcode percent issue on template.
+
+#### Version 3.7.1
+- Feature : Change Installment rendered template.
+
+#### Version 3.7.0
+- Issues : installment table currency issue.
+- Issues : onBlur event event added for binRequest.
+
+#### Version 3.5.7
+- Issues : get_price_html issues..
+
+#### Version 3.5.6
+- Issues : Variable product get_price_html issues..
+
+#### Version 3.5.3
+- Issues : Bonus Card image issue.
+
+#### Version 3.5.2
+- Issues : Bonus Card image issue.
+- Issue : Installment rate with 0 percent display issue
+- Feature : Change installment tab visiblity and ordering via admin panel.
+
+#### Version 3.5.1
+- Issues : Pricing issue on product summary.
+- Issues : Mobile Installment table css issues.
+
+#### Version 3.5
+- Feature : WooCommerce tabs has new installment tabs
+
+#### Version 3.0.4
+- Issue : Subscriptions recurring notes for Moka Order Description..
+- Issue : Add new column for subscription table.
+- Feature : Yearly subscription period added.
+
+#### Version 3.0.3
+- Issue : Subscriptions card token issues.
+
+#### Version 3.0.2
+- Issue : Subscriptions period issues.
+
+
 #### Version 3.0.1
 - Feature : Subscriptions class issues. 
 
