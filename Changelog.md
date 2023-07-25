@@ -1,3 +1,8 @@
+#### Version 3.7.4
+- Issue : Redeclare issue fixed.
+- Improvement : Redundant card informations requests blocked.
+- Improvement : Result check to all requests.
+
 #### Version 3.7.3
 - Issue : CSS issues on radio selections checkout page.
 
