@@ -1,3 +1,6 @@
+#### Version 3.7.5
+- Issue : Installment issue fixed.
+
 #### Version 3.7.4
 - Issue : Redeclare issue fixed.
 - Improvement : Redundant card informations requests blocked.
