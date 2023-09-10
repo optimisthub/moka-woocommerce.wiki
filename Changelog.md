@@ -1,3 +1,13 @@
+#### Version 3.7.7
+- Issue : number_format round up issue.
+- Improvement : Currency symbol.
+- Improvement : Installment tab.
+- Improvement : Performence issue.
+- Improvement : Translations updated.
+- Feauture : Option to show instalment total amount.
+- Security : Installement rate calculation logic has been changed.
+- Security : Oder Total calculation logic has been changed.
+
 #### Version 3.7.5
 - Issue : Installment issue fixed.
 
