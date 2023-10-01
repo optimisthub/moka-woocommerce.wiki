@@ -1,3 +1,12 @@
+#### Version 3.7.8
+- Feauture : Limit instalment.
+- Feauture : Limit instalment by product
+- Feauture : Remote connection test
+- Feauture : Dealer informations test
+- Feauture : Debug mode
+- Improvement : Translations updated
+- Security : Subscription queries updated
+
 #### Version 3.7.7
 - Issue : number_format round up issue.
 - Improvement : Currency symbol.
