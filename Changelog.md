@@ -1,7 +1,7 @@
 #### Version 3.8.3
 - Improvement : Force update check
 - Improvement : Translations Update
-- Isuue : Self update error at some cases
+- Issue : Self update error at some cases
 - Issue : Installment fee tax
 
 #### Version 3.8.2
